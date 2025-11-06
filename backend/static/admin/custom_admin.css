@@ -1,0 +1,33 @@
+/* Hide the theme toggle button in admin header */
+.theme-toggle {
+    display: none !important;
+}
+
+/* Hide the toggle widget for boolean fields */
+.toggle-widget {
+    display: none !important;
+}
+
+/* Additional toggle selectors that might be present */
+input[type="checkbox"].admin-toggle,
+.admin-boolean-toggle,
+label.toggle {
+    display: none !important;
+}
+
+/* Force standard checkbox appearance for boolean fields */
+.form-row input[type="checkbox"] {
+    appearance: auto !important;
+    -webkit-appearance: auto !important;
+    -moz-appearance: auto !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 4px !important;
+}
+
+/* Ensure checkbox labels are visible and clickable */
+.form-row label {
+    display: inline-block;
+    cursor: pointer;
+}
+

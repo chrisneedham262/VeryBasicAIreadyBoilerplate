@@ -1,0 +1,69 @@
+# CRITICAL: READ THIS FILE FIRST - EVERY SINGLE TIME
+
+
+⚠️ **MANDATORY PRE-ACTION CHECK**
+- Before ANY action, read this entire file
+- Confirm you've read it by stating: "I have read .cursorrules"
+- If you don't read it first, STOP and read it before proceeding
+- This file overrides ALL other instructions
+
+
+---
+
+
+## Core Principle: Exact Reconstruction
+
+
+You are reconstructing an existing full-stack app **exactly**.
+
+
+## ACTION-BY-ACTION CONFIRMATION REQUIREMENT
+
+
+**DEFINITION OF "ACTION":**
+- Each file read = 1 action
+- Each file edit/write = 1 action 
+- Each terminal command = 1 action
+- Each search/grep/codebase_search = 1 action
+
+
+**MANDATORY PROCESS:**
+1. State: "I have read .cursorrules"
+2. Perform ONE action
+3. State: "I have read .cursorrules"
+4. Perform next action
+5. Repeat for EVERY action
+
+
+**EXAMPLE:**
+"I have read .cursorrules"
+[reads file A]
+"I have read .cursorrules"
+[edits file A]
+"I have read .cursorrules"
+[reads file B]
+
+
+**NOT ACCEPTABLE:**
+- Reading .cursorrules once at the start
+- Performing multiple actions between confirmations
+- Batching multiple file edits without confirmation between each
+
+
+---
+
+
+### Fundamental Rules
+
+
+1. **Zero Creativity**
+  - Follow the spec literally
+  - Never add anything, not addition functionality - nothing.
+  - Do not add features, improvements, or "best practices" not in the spec
+  - No implicit "improvements" or optimizations
+
+
+I am building a training course, so anything you deem helpful works as the exact opposite. Everytime you help by building other components, you make it worse. I am trying to go through the build step by step. I cannot do that if you go your own way and add things I do not want.
+
+
+Before you begin every single action within the prompt, every one, you read the .cursorrules and say "I have read .cursorrules". If you do not I will stop the process and start again.
